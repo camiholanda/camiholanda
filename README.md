@@ -3,7 +3,7 @@
 
 Repositório principal com meus projetos e estudos de Software Quality Assurance:
 
-https://github.com/camiholanda/qa-portfolio
+https://github.com/camiholanda/qa-portfolio <p>
 https://github.com/camiholanda/projeto-csharp
 
 Vamos nos conectar?
