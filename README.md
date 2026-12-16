@@ -4,6 +4,8 @@
 
 [![Projetos e Estudos em CSharp](https://img.shields.io/badge/REPOSIT%C3%93RIO%20COM%20MEUS%20PROJETOS%20E%20ESTUDOS%20EM%20C%23-4B0082?style=for-the-badge&labelColor=4B0082)](https://github.com/camiholanda/projeto-csharp)
 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=camiholanda&layout=compact&theme=transparent&hide_border=true&langs_count=8&hide=Portugol&bg_color=190D24&title_color=C084FC&text_color=E9D5FF&border_color=7E22CE" />
+
 Vamos nos conectar?
 
 <p align="left">
